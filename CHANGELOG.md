@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-05)
+## Unreleased (2026-12-16)
 
 <section class="features">
 
@@ -17,12 +17,26 @@
 
 <!-- /.features -->
 
+<section class="issues">
+
+### Closed Issues
+
+This release closes the following issue:
+
+[#16182](https://github.com/stdlib-js/stdlib/issues/16182)
+
+</section>
+
+<!-- /.issues -->
+
 <section class="commits">
 
 ### Commits
 
 <details>
 
+-   [`2da1434`](https://github.com/stdlib-js/stdlib/commit/2da143418ec24d8154f5dd58974647b78528aea6) - **style:** resolve lint errors [(#16183)](https://github.com/stdlib-js/stdlib/pull/16183) _(by Kratos, Athan Reines)_
+-   [`c62ed72`](https://github.com/stdlib-js/stdlib/commit/c62ed729d0d2b0d68991fe599931b10896b7be63) - **docs:** clean-up [(#16728)](https://github.com/stdlib-js/stdlib/pull/16728) _(by Philipp Burckhardt)_
 -   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
 -   [`30a60be`](https://github.com/stdlib-js/stdlib/commit/30a60be99f60b02f409f371bd9f8caf241059feb) - **chore:** update keywords [(#16278)](https://github.com/stdlib-js/stdlib/pull/16278) _(by Philipp Burckhardt)_
 -   [`d8a1167`](https://github.com/stdlib-js/stdlib/commit/d8a116756a94bac9aeb0b4b5643fbca221de41f3) - **chore:** rename C source files according to convention [(#15435)](https://github.com/stdlib-js/stdlib/pull/15435) _(by Philipp Burckhardt)_
@@ -50,10 +64,11 @@
 
 ### Contributors
 
-A total of 7 people contributed to this release. Thank you to the following contributors:
+A total of 8 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Karan Anand
+-   Kratos
 -   Lokesh Ranjan
 -   Muhammad Haris
 -   Nakul Krishnakumar
